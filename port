@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ADADI ANGEL — Data Analyst</title>
+  <meta name="description" content="Portfolio of ADADI ANGEL — Data Analyst turning data into clear insights for smart business decisions." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta property="og:title" content="ADADI ANGEL — Data Analyst" />
+  <meta property="og:description" content="Data analyst with business acumen, delivering insights that drive decisions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/preview.jpg" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="logo" href="#home" aria-label="Home">ADADI<span class="accent">.</span>ANGEL</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul id="primary-nav" class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeToggle" class="btn-ghost" aria-label="Toggle dark mode">🌓</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I’m <span class="accent">ADADI ANGEL</span></h1>
+          <p class="lead">Data Analyst with Business Administration background. I turn data into clear insights that support smart business decisions—combining analytical rigor with strong business understanding to solve real‑world problems.</p>
+          <div class="cta">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn-ghost" href="assets/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+          </div>
+          <ul class="social">
+            <li><a href="#" aria-label="GitHub">GitHub</a></li>
+            <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+            <li><a href="mailto:you@example.com" aria-label="Email">Email</a></li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <img src="1766866652.jpg?ar=landscape" alt="Abstract data analysis, business intelligence, and insights visualization" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>I’m a data analyst with a background in Business Administration, skilled at turning data into clear insights that support smart business decisions. I combine analytical thinking with strong business understanding to solve real-world problems.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="pill-list" aria-label="Skills">
+          <li>Excel / Google Sheets</li>
+          <li>SQL (PostgreSQL, MySQL)</li>
+          <li>Python (Pandas, NumPy)</li>
+          <li>Power BI</li>
+          <li>Tableau</li>
+          <li>Data Cleaning & Wrangling</li>
+          <li>Data Visualization</li>
+          <li>A/B Testing</li>
+          <li>Descriptive & Inferential Stats</li>
+          <li>Business Reporting</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid projects-grid">
+          <article class="project">
+            <img src="assets/project1.jpg" alt="Sales Performance Dashboard in Power BI" loading="lazy" />
+            <div class="project-body">
+              <h3>Sales Performance Dashboard</h3>
+              <p>Power BI dashboard tracking revenue, margins, cohorts, and regional trends. Result: identified a 12% upsell opportunity.</p>
+              <div class="actions">
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn-ghost" href="#" target="_blank" rel="noopener">Details</a>
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <img src="assets/project2.jpg" alt="Customer Churn Analysis in Python" loading="lazy" />
+            <div class="project-body">
+              <h3>Customer Churn Analysis</h3>
+              <p>SQL + Python pipeline for churn drivers; visualized SHAP-like feature impacts and recommended retention actions.</p>
+              <div class="actions">
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn-ghost" href="#" target="_blank" rel="noopener">Code/Notebook</a>
+              </div>
+            </div>
+          </article>
+          <article class="project">
+            <img src="assets/project3.jpg" alt="Operations KPI Scorecard" loading="lazy" />
+            <div class="project-body">
+              <h3>Operations KPI Scorecard</h3>
+              <p>Automated weekly scorecard from spreadsheets to SQL + Tableau, cutting reporting time by 80%.</p>
+              <div class="actions">
+                <a class="btn" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn-ghost" href="#" target="_blank" rel="noopener">Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Interested in working together? Send a message:</p>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="contact" />
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+        <p class="muted">Or email: <a href="mailto:you@example.com">you@example.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> ADADI ANGEL. All rights reserved.</p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
